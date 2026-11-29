@@ -18,7 +18,6 @@
 ![Claude](https://img.shields.io/badge/Claude-EDA88C?style=flat&logo=claude&logoColor=black)
 ![Gemini](https://img.shields.io/badge/Gemini-292E3A?style=flat&logo=googlegemini&logoColor=8EACFF)
 ![Grok](https://img.shields.io/badge/Grok-171717?style=flat&logo=x&logoColor=white)
-![Grokbot](https://img.shields.io/badge/Grokbot-292E3A?style=flat)
 ![Perplexity](https://img.shields.io/badge/Perplexity-292E3A?style=flat&logo=perplexity&logoColor=20B8CD)
 ![ManyChat](https://img.shields.io/badge/ManyChat-292E3A?style=flat&logo=manychat&logoColor=white)
 ![Zapier](https://img.shields.io/badge/Zapier-292E3A?style=flat&logo=zapier&logoColor=FF4F00)
