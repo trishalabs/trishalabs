@@ -69,7 +69,3 @@
 ## 🏆 achievements unlocked
 
 <img src="./achievements-final.png" width="100%" />
-
-
-
-<img src="./b42e565272ce9fa03a8df4e80d0ca8ce Background Removed.png" width="280" alt="trisha" />
