@@ -61,11 +61,3 @@
   <i>🪐 made on earth. curious about everything beyond it.</i>
 </p>
 
-
-## 🎮 skill inventory
-
-<img src="./skill-inventory-final.png" width="100%" />
-
-## 🏆 achievements unlocked
-
-<img src="./achievements-final.png" width="100%" />
