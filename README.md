@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./banner.png" width="100%" alt="trishalabs" />
+</p>
 
 # hi, i'm trisha! 🧪
 
