@@ -62,18 +62,14 @@
 </p>
 
 
-
 ## 🎮 skill inventory
 
-<p align="center">
-  <img src="./skill-inventory-transparent.png" width="100%" alt="Marketing skills and expertise">
-</p>
+<img src="./skill-inventory-final.png" width="100%" />
 
 ## 🏆 achievements unlocked
 
-<p align="center">
-  <img src="./achievements-transparent.png" width="100%" alt="Professional achievements">
-</p>
+<img src="./achievements-final.png" width="100%" />
+
 
 
 <img src="./b42e565272ce9fa03a8df4e80d0ca8ce Background Removed.png" width="280" alt="trisha" />
