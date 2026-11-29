@@ -53,8 +53,8 @@
 
 ## 🔗 let's connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](YOUR_LINKEDIN_URL)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-161B22?style=for-the-badge&logo=whatsapp&logoColor=25D366)](https://wa.me/YOUR_NUMBER)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/trishaparas/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-161B22?style=for-the-badge&logo=whatsapp&logoColor=25D366)](https://wa.me/+639082359159)
 [![Email](https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=E4B5ED)](mailto:parastrishamae16@gmail.com)
 
 <p align="center">
@@ -62,18 +62,18 @@
 </p>
 
 
-## what i do 💻
 
-- growth marketing & content strategy
-- ai-powered marketing automation
-- seo, aeo & organic acquisition
-- marketing operations & systems
+## 🎮 skill inventory
 
-## selected work 📈
+<p align="center">
+  <img src="./skill-inventory-transparent.png" width="100%" alt="Marketing skills and expertise">
+</p>
 
-- 📱 0 → 100k+ followers
-- 🤖 ai-powered content operations
-- 📍 multi-location seo & aeo
-- 🧩 b2b growth & acquisition
+## 🏆 achievements unlocked
+
+<p align="center">
+  <img src="./achievements-transparent.png" width="100%" alt="Professional achievements">
+</p>
+
 
 <img src="./b42e565272ce9fa03a8df4e80d0ca8ce Background Removed.png" width="280" alt="trisha" />
