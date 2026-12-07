@@ -8,7 +8,7 @@
 
 - 🎀 *i'm open to work*
 - 💻 *i work in:* growth marketing, ai & automated retail
-- 📖 *i'm currently learning:* mathematics & citizen science
+- 📖 *i'm currently learning:* mathematics & materials science
 - 🦢 *pronouns:* she/her
 - 🫧 *fun fact:* every hobby eventually becomes a research project.
 
